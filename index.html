@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="iPAS AI 應用規劃師初級每日學習、模擬測驗與隔日錯題追蹤。">
+<title>iPAS AI 備考學習室</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="content.js"></script><script defer src="explanations.js"></script><script defer src="lesson-guide.js"></script><script defer src="lesson-deep.js"></script><script defer src="study-format.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#today"><span class="brand-mark">AI<span>✦</span></span><span><strong>iPAS 學習室</strong><small>AI 應用規劃師・初級</small></span></a>
+  <nav aria-label="主要功能">
+    <button class="nav active" data-view="today"><span class="nav-icon" aria-hidden="true">◈</span><span class="nav-label">今日學習</span></button>
+    <button class="nav" data-view="plan"><span class="nav-icon" aria-hidden="true">▤</span><span class="nav-label">學習計畫</span></button>
+    <button class="nav" data-view="review"><span class="nav-icon" aria-hidden="true">↻</span><span class="nav-label">錯題複習</span> <b id="navDue">0</b></button>
+    <button class="nav" data-view="history"><span class="nav-icon" aria-hidden="true">▣</span><span class="nav-label">作答紀錄</span></button>
+    <button class="nav" data-view="resources"><span class="nav-icon" aria-hidden="true">▧</span><span class="nav-label">學習資源</span></button>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="side-progress"><div class="row-between"><span>課程進度</span><strong id="sidePercent">0%</strong></div><div class="track"><i id="sideBar"></i></div><p id="sideText">已完成 0 / 30 天</p></div>
+    <button data-view="settings" class="settings"><span aria-hidden="true">⚙</span> <span class="settings-label">學習設定與備份</span></button>
+  </div>
+</aside>
+<main>
+<header class="top"><div class="crumb" id="crumb">學習室 <span>/</span> 今日學習</div><div class="top-right"><div class="date-display" id="todayDate"></div><div class="reading-controls" role="group" aria-label="調整閱讀文字大小"><button type="button" id="zoomOut" aria-label="縮小文字">A−</button><button type="button" id="zoomReset" aria-label="恢復預設文字大小">100%</button><button type="button" id="zoomIn" aria-label="放大文字">A＋</button></div></div></header>
+<div id="storageNotice" class="notice warn" hidden></div>
+<div id="app" tabindex="-1"></div>
+<footer>iPAS 初級備考 ・ 個人學習工具 ・ 自編模擬題，非官方題庫</footer>
+</main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>
